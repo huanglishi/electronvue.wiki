@@ -15,5 +15,6 @@ npm config rm https-proxy
 安装cnpm镜像
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 使用代理registry
-npm config set registry https://registry.npm.taobao.o
+npm config set registry https://registry.npm.taobao.org
+
 ```
