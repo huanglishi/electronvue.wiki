@@ -11,6 +11,7 @@ yarn config delete proxy
 npm config rm proxy
 npm config rm https-proxy
 ```
+
 ```
 安装cnpm镜像
 npm install -g cnpm --registry=https://registry.npm.taobao.org
